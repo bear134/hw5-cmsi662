@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff4e6;
+    color: #333;
+    margin: 40px;
+}
+
+h1 {
+    color: #d35400;
+}
+
+input {
+    padding: 6px;
+    margin: 4px;
+}
+
+button, input[type="submit"] {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #cf711f;
+}
+
+a {
+    color: #d35400;
+}
